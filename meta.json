@@ -1,0 +1,77 @@
+{
+  "flows": [
+    {
+      "channel": "YouTube",
+      "headline": "Protect all your accounts",
+      "paywall_opens_on": "Yearly, after their first account is scanned and its code shows: “Account Added Successfully”",
+      "note": "asks “Which accounts do you want to protect first?” and names them on the paywall: “Google is protected. Pro adds Instagram…”"
+    },
+    {
+      "channel": "Apple Ads",
+      "term": "authenticator",
+      "headline": "Scan the QR code. Get your code.",
+      "paywall_opens_on": "Yearly, after their code is copied",
+      "note": "Free and Pro side by side: “Keep this code. Add every other account.”"
+    },
+    {
+      "channel": "Apple Ads",
+      "term": "microsoft authenticator",
+      "headline": "Your Microsoft codes, in Authenticator",
+      "paywall_opens_on": "Yearly, after Microsoft’s steps and the Microsoft code",
+      "note": "proof first: “Trusted by over 1,000,000 Users” and ★ 4.3 above the plans"
+    }
+  ],
+  "prices": {
+    "yearly": "$49.99",
+    "weekly": "$6.99",
+    "monthly": "$19.99",
+    "trial": "none",
+    "source": "US App Store listing, In-App Purchases (“Yearly Subscription”, “Weekly Standart”, “Monthly Plus Subscription”); TR phones use the Turkish App Store prices"
+  },
+  "today": {
+    "text": "every install, whatever ad or search it came from, lands on the same App Store page and one first launch, with the plans at first open, before the first code",
+    "source": "audit_frames"
+  },
+  "asks": [
+    "Which accounts do you want to protect first?",
+    "Where is the QR code?",
+    "Which Microsoft account is it?"
+  ],
+  "paywall": {
+    "headline": "Protect all your accounts",
+    "uses_answers": true
+  },
+  "rebuild": "each ad and search opens its own first launch: one question, a first code before the price, a paywall that names what they protect, and one monthly offer when they close it",
+  "ideas": [
+    {
+      "n": 1,
+      "title": "Give the first code before the price",
+      "screen": "First code",
+      "outcome": "CR +10–20%"
+    },
+    {
+      "n": 2,
+      "title": "Ask what they protect, then use it",
+      "screen": "One question",
+      "outcome": "CR +5–10%"
+    },
+    {
+      "n": 3,
+      "title": "Show the yearly as $0.96 a week",
+      "screen": "Paywall",
+      "outcome": "ARPU +10–15%"
+    },
+    {
+      "n": 4,
+      "title": "Put your proof by the button",
+      "screen": "Paywall",
+      "outcome": "CR +3–8%"
+    },
+    {
+      "n": 5,
+      "title": "Offer the month when they close",
+      "screen": "On close",
+      "outcome": "CR +3–8%"
+    }
+  ]
+}
